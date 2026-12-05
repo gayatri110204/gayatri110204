@@ -2,7 +2,7 @@
 
 # Hey, I'm Gayatri 👋
 
-### AI & Data Science Student · Python Developer · AI/ML Enthusiast
+### AI & Data Science · Python Developer · AI/ML
 
 Building practical AI products, intelligent automation, and scalable backend systems.
 
