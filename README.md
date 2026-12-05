@@ -104,16 +104,14 @@ I'm pursuing a **B.Tech in Artificial Intelligence & Data Science at Vishwakarma
 ## 📊 GitHub at a Glance
 
 <div align="center">
-  <img
-    src="https://raw.githubusercontent.com/gayatri110204/gayatri110204/stats-output/stats.svg"
-    height="170"
-    alt="Gayatri's GitHub statistics"
-  />
-  <img
-    src="https://raw.githubusercontent.com/gayatri110204/gayatri110204/languages-output/languages.svg"
-    height="170"
-    alt="Gayatri's most used languages"
-  />
+  <img width="35%" src="https://github-readme-stats.shion.dev/api?username=gayatri110204&theme=dark&hide_border=true&include_all_commits=true&count_private=false" alt="GitHub Statistics" />
+
+  <img width="35%" src="https://streak-stats.demolab.com/?user=gayatri110204&theme=dark&hide_border=true" alt="GitHub Contribution Streak" />
+
+  <br/>
+
+  <img width="35%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=gayatri110204&theme=dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact" alt="Most Used Languages" />
+
   <img data-importer="snake" src="https://raw.githubusercontent.com/gayatri110204/gayatri110204/snake-output/snake.svg" alt="Snake animation" />
 
 </div>
@@ -129,13 +127,8 @@ I'm pursuing a **B.Tech in Artificial Intelligence & Data Science at Vishwakarma
   <a href="https://github.com/gayatri110204">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
+  <a href="https://www.linkedin.com/in/gayatri-kad/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </div>
 
-<div align="center">
-
-*Curiosity → Experiments → Engineering → Impact.*
-
-</div>
