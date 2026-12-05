@@ -28,7 +28,6 @@ I'm pursuing a **B.Tech in Artificial Intelligence & Data Science**. I enjoy bui
 - 🔭 Working on AI-powered health-tech mobile and backend workflows with React Native, FastAPI, and Claude APIs.
 - ⚙️ Interested in scalable systems, real-time data pipelines, and practical proof-of-concepts.
 - 🌱 Core member of Google Developer Groups and involved in student technology communities.
-- 📍 Pune, India
 
 ## 🧰 Tech Stack
 
