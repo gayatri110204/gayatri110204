@@ -22,7 +22,7 @@ Building practical AI products, intelligent automation, and scalable backend sys
 
 ## 👩‍💻 About Me
 
-I'm pursuing a **B.Tech in Artificial Intelligence & Data Science at Vishwakarma University, Pune (2024–2027)**. I enjoy building useful technology at the intersection of AI, backend engineering, and automation.
+I'm pursuing a **B.Tech in Artificial Intelligence & Data Science**. I enjoy building useful technology at the intersection of AI, backend engineering, and automation.
 
 - 🧠 Interested in applied AI, LLM applications, computer vision, and intelligent automation.
 - 🔭 Working on AI-powered health-tech mobile and backend workflows with React Native, FastAPI, and Claude APIs.
